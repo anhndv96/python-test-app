@@ -1,0 +1,8 @@
+services:
+  python-test-app:
+    build: 
+      context: .
+      dockerfile: Dockerfile
+    image: python-test-app:latest
+    container_name: python-test-app
+    restart: always
